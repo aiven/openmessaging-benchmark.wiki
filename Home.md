@@ -1,1 +1,1 @@
-Welcome to the openmessaging-benchmark wiki!
+Welcome to the Aiven's openmessaging-benchmark wiki!
