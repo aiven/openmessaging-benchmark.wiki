@@ -21,6 +21,32 @@ avn service create -t kafka $KAFKA_SVC_NAME \
   -c kafka_version=4.0
 ```
 
+Diskless configs:
+
+```
+inkless.control.plane.class=io.aiven.inkless.control_plane.postgres.PostgresControlPlane
+inkless.control.plane.connection.string=jdbc\:postgresql\://...
+inkless.control.plane.max.connections=3
+inkless.control.plane.read.connection.string=jdbc\:postgresql\://...
+inkless.control.plane.read.max.connections=30
+inkless.control.plane.write.connection.string=jdbc\:postgresql\://...
+inkless.control.plane.write.max.connections=2
+
+inkless.produce.commit.interval.ms=250
+inkless.produce.buffer.max.bytes=4194304
+
+inkless.produce.upload.thread.pool.size=128
+inkless.fetch.data.thread.pool.size=128
+inkless.fetch.metadata.thread.pool.size=32
+
+inkless.fetch.min.bytes=65536
+inkless.fetch.max.wait.ms=250
+
+inkless.storage.backend.class=io.aiven.inkless.storage_backend.s3.S3Storage
+inkless.storage.s3.region=eu-central-1
+inkless.storage.s3.aws.http.max.connections=300
+```
+
 PG plan: business-64
 
 OMB Driver:
