@@ -1,4 +1,4 @@
-# 2025-11 Diskless Performance Test
+# 2025-11 Diskless Performance
 
 Throuhgput: 1GiB in, 3GiB out
 
